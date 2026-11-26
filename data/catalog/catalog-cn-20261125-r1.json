@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "endfield-cn-catalog-20261125-r1",
+  "created_at": "2026-11-25T12:00:00+08:00",
+  "region": "CN",
+  "notes": "初始目录基于阶段0已阅读的官方公告摘录；概率来自用户确认，尚未完成全部历史Wiki回填。预告不代表实际开放。历史池使用此概率基线时不是该期官方概率已经核验。",
+  "rules": [
+    {
+      "schema_version": 1,
+      "snapshot_id": "endfield-cn-user-20261125-r1",
+      "captured_date": "2026-11-25",
+      "timezone": "Asia/Shanghai",
+      "region": "CN",
+      "source_type": "user_confirmed",
+      "source_record": "USR-20261125-r1",
+      "documentation": "docs/phase-1/用户确认规则.md",
+      "historical_backfill_policy": "bind_each_banner_to_its_applicable_snapshot",
+      "common_normal_six_star": {
+        "base_probability": "0.008",
+        "soft_pity_after_failures": 65,
+        "soft_pity_increment": "0.05",
+        "hard_pity_pull": 80,
+        "reset_on_any_six_star": true,
+        "models_five_star": false
+      },
+      "single_up_distribution": {
+        "up_conditional_probability": "0.5",
+        "off_conditional_probability": "0.5",
+        "off_allocation": "equal_per_eligible_character",
+        "same_on_base_soft_and_80_pity": true,
+        "override_at_120": "current_up_probability_one"
+      },
+      "first_up_guarantee": {
+        "pull_threshold": 120,
+        "uses_normal_pulls_only": true,
+        "one_time": true,
+        "early_normal_up_fulfills": true,
+        "expedited_up_fulfills": false,
+        "off_six_star_resets_progress": false,
+        "threshold_action": "replace_this_pull_with_current_up",
+        "resets_six_star_pity": true,
+        "restarts_after_fulfillment": false
+      },
+      "pool_types": {
+        "chartered": {
+          "six_star_pity_scope": "chartered_all",
+          "up_guarantee_scope": "banner_instance",
+          "reward_scope": "banner_instance",
+          "off_roster": "eligible_prior_two_limited_and_standard",
+          "expedited_normal_milestones": [
+            30
+          ],
+          "expedited_pulls_per_milestone": 10,
+          "expedited_carry": "this_instance_only",
+          "intelligence_book_milestone": 60,
+          "book_target": "next_chartered_instance",
+          "book_normal_tickets": 10,
+          "token_period": 240,
+          "token_is_random_pull": false
+        },
+        "reconstruction": {
+          "six_star_pity_scope": "reconstruction_all",
+          "up_guarantee_scope": "character_rerun_family",
+          "reward_scope": "character_rerun_family",
+          "off_roster": "standard_only",
+          "expedited_normal_milestones": [
+            30,
+            60,
+            90
+          ],
+          "expedited_pulls_per_milestone": 10,
+          "expedited_carry": "same_rerun_family",
+          "intelligence_book_milestone": null,
+          "token_period": 240,
+          "token_is_random_pull": false
+        },
+        "standard": {
+          "six_star_pity_scope": "standard_only",
+          "up_guarantee_scope": null,
+          "reward_scope": null,
+          "analysis_scope": "six_star_total",
+          "implements_300_selection": false
+        }
+      },
+      "expedited": {
+        "six_star_probability_per_pull": "0.008",
+        "soft_pity": false,
+        "six_star_hard_pity": false,
+        "independent_six_star_trials": true,
+        "character_distribution": "single_up_distribution",
+        "changes_normal_pity": false,
+        "changes_first_up_guarantee": false,
+        "changes_reward_progress": false
+      },
+      "evaluation": {
+        "primary_metric": "individual_character_weighted_midrank",
+        "formula": "sum(character_count[j] * character_weight[j])",
+        "weight_format": "nonnegative_finite_decimal",
+        "at_least_one_positive_weight": true,
+        "tie_policy": "midrank",
+        "presets": [
+          "up_off_1_1",
+          "up_off_2_1",
+          "up_off_3_1",
+          "up_off_5_1",
+          "up_off_1_0"
+        ],
+        "include_deterministic_rewards_in_random_score": false,
+        "individual_mode_requires_character_counts": true
+      },
+      "catalog_updates": {
+        "wiki_backfill_requested": true,
+        "hot_rule_data_updates_requested": true,
+        "preserve_existing_snapshots": true,
+        "exact_open_time_required_for_single_banner_analysis": false
+      },
+      "deferred": [
+        "beginner_40",
+        "standard_300_selection",
+        "celebration_four_up_rules_pending_catalog"
+      ]
+    }
+  ],
+  "banners": [
+    {
+      "id": "cn-chartered-koke-20261125",
+      "name": "锻砧、行囊与蜜糖 · 小刻",
+      "type": "chartered",
+      "version": "穿越甚大蘑境与你相逢",
+      "up_id": "koke",
+      "characters": [
+        {
+          "id": "koke",
+          "name": "小刻",
+          "kind": "limited"
+        },
+        {
+          "id": "minghe",
+          "name": "明河",
+          "kind": "limited"
+        },
+        {
+          "id": "si",
+          "name": "祀",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "status": "ready",
+      "is_demo": false,
+      "source_type": "official_roster_user_confirmed_probability",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/8535",
+        "https://endfield.hypergryph.com/news/5979"
+      ],
+      "opens_at": null,
+      "closes_at": "2026-12-23T11:59:00+08:00",
+      "opening_note": "2026-11-25版本维护后，实际开服时分待核实",
+      "closing_note": "2026-12-23 11:59（UTC+8）"
+    },
+    {
+      "id": "cn-reconstruction-gilberta-1-20261125",
+      "name": "致每一个飘游之愿 · 洁尔佩塔 · 重构1",
+      "type": "reconstruction",
+      "version": "穿越甚大蘑境与你相逢",
+      "up_id": "gilberta",
+      "characters": [
+        {
+          "id": "gilberta",
+          "name": "洁尔佩塔",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "status": "ready",
+      "is_demo": false,
+      "source_type": "official_roster_user_confirmed_probability",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/7201",
+        "https://endfield.hypergryph.com/news/5979"
+      ],
+      "opens_at": null,
+      "closes_at": "2026-12-16T11:59:00+08:00",
+      "family_id": "gilberta-reruns",
+      "opening_note": "2026-11-25版本维护后，实际开服时分待核实",
+      "closing_note": "2026-12-16 11:59（UTC+8）"
+    },
+    {
+      "id": "cn-reconstruction-rossi-1-20261216",
+      "name": "绯红瑰宝 · 洛茜 · 重构1（预告）",
+      "type": "reconstruction",
+      "version": "穿越甚大蘑境与你相逢",
+      "up_id": "rossi",
+      "characters": [
+        {
+          "id": "rossi",
+          "name": "洛茜",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "status": "ready",
+      "is_demo": false,
+      "source_type": "official_roster_user_confirmed_probability",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/5979"
+      ],
+      "opens_at": "2026-12-16T12:00:00+08:00",
+      "closes_at": null,
+      "family_id": "rossi-reruns",
+      "opening_note": "2026-12-16 12:00（UTC+8），官方预告",
+      "closing_note": "版本更新维护前，日期待确认"
+    },
+    {
+      "id": "cn-reconstruction-yvonne-1-20260924",
+      "name": "绚丽异彩 · 伊冯 · 重构1",
+      "type": "reconstruction",
+      "version": "雪凇幽梦",
+      "up_id": "yvonne",
+      "characters": [
+        {
+          "id": "yvonne",
+          "name": "伊冯",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "status": "ready",
+      "is_demo": false,
+      "source_type": "official_roster_user_confirmed_probability",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/4776"
+      ],
+      "opens_at": null,
+      "closes_at": null,
+      "family_id": "yvonne-reruns",
+      "opening_note": "2026-09-24，公告预告日期；时分待核实",
+      "closing_note": "待核实"
+    },
+    {
+      "id": "cn-standard",
+      "name": "基础寻访 · 六星总数",
+      "type": "standard",
+      "version": "用户确认规则r1",
+      "up_id": null,
+      "characters": [],
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "status": "ready",
+      "is_demo": false,
+      "source_type": "official_roster_user_confirmed_probability",
+      "source_urls": [],
+      "opens_at": null,
+      "closes_at": null,
+      "opening_note": "常驻池",
+      "closing_note": "长期开放"
+    },
+    {
+      "id": "cn-reconstruction-tangtang-1-20261029",
+      "name": "祖泉的新流 · 汤汤 · 重构1",
+      "type": "reconstruction",
+      "status": "pending",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/3893"
+      ],
+      "pending_reason": "已取得奖励公告，完整六星名单与该期概率适用性尚未归档。"
+    },
+    {
+      "id": "cn-celebration-4up-202605",
+      "name": "2026年5月 · 庆典四UP",
+      "type": "celebration",
+      "status": "pending",
+      "source_urls": [],
+      "pending_reason": "用户提供的历史线索；待Wiki补齐具名卡池、名单和独立四UP机制。"
+    },
+    {
+      "id": "cn-celebration-4up-202612",
+      "name": "2026年12月 · 庆典四UP",
+      "type": "celebration",
+      "status": "pending",
+      "source_urls": [],
+      "pending_reason": "用户提供的未来开放线索；待Wiki与官方确认，禁止套用单UP规则。"
+    }
+  ]
+}

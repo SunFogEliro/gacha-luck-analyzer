@@ -1,0 +1,1 @@
+规则JSON是data/rules/endfield下不可变快照的打包副本；测试验证二者逐字节一致。

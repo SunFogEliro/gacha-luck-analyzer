@@ -1,0 +1,3067 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "cn-banners-20261126-r1",
+  "captured_at": "2026-11-26T12:00:00+08:00",
+  "notes": "首批可核实历史目录，非完整全历史；地区CN。规则按对应模板绑定。",
+  "banners": [
+    {
+      "id": "ba-cn-20261210-016361df44",
+      "game_id": "blue_archive",
+      "name": "律【限定复刻】日奈（泳装）、伊织（泳装）",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-12-10",
+      "closes_on": "2026-12-17",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20261126-55677e5beb",
+      "game_id": "blue_archive",
+      "name": "美代、冬【复刻】时雨、美游",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-11-26",
+      "closes_on": "2026-12-10",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20261112-c9b2f89a72",
+      "game_id": "blue_archive",
+      "name": "美咲（泳装）【限定复刻】纱织（泳装）、日和（泳装）【复刻】白子（泳装）、野宫（泳装）",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-11-12",
+      "closes_on": "2026-11-26",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20261029-8a03b98305",
+      "game_id": "blue_archive",
+      "name": "艾利、庚",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-10-29",
+      "closes_on": "2026-11-12",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20261022-09a045b677",
+      "game_id": "blue_archive",
+      "name": "【复刻】康娜（泳装）、吹雪（泳装）、宫子（泳装）、萌绘（泳装）、咲（泳装）",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-10-22",
+      "closes_on": "2026-10-29",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ak-20261009-d706b2c1",
+      "game_id": "arknights",
+      "name": "寻访模拟/海渊巡游 · 克莱门莎",
+      "profile_id": "ak-cn-single-150",
+      "up_names": [
+        "克莱门莎"
+      ],
+      "opens_at": "2026-10-09T12:00:00+08:00",
+      "closes_at": "2026-10-23T03:59:00+08:00",
+      "status": "ready",
+      "source_urls": [
+        "https://prts.wiki/w/卡池一览",
+        "https://prts.wiki/w/寻访规则"
+      ],
+      "source_type": "wiki_archived",
+      "evidence": {
+        "url": "https://prts.wiki/w/卡池一览",
+        "archive": "out/ak-history-browser-20261126.html",
+        "sha256": "5d88d7b3d2625df0bac2966c2528a955f8a8c074687a1ff6cde5411b3bf05947",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20261008-fabbf273ae",
+      "game_id": "blue_archive",
+      "name": "夏（乐队）【限定复刻】和纱（乐队）、好美（乐队）",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-10-08",
+      "closes_on": "2026-10-22",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20261001-a2ffe2a493",
+      "game_id": "blue_archive",
+      "name": "【限定】渚（泳装）、未花（泳装）【限定复刻】日奈（礼服）",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-10-01",
+      "closes_on": "2026-10-08",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260924-c43e359724",
+      "game_id": "blue_archive",
+      "name": "【限定】圣娅（泳装）、莲见（泳装）",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-09-24",
+      "closes_on": "2026-10-01",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260910-e250a834bf",
+      "game_id": "blue_archive",
+      "name": "桔梗（泳装）、莲华（泳装）、紫（泳装）【限定复刻】泉奈（泳装）、千世（泳装）【复刻】三森（泳装）",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-09-10",
+      "closes_on": "2026-09-24",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260903-246bab4e37",
+      "game_id": "blue_archive",
+      "name": "纱织（礼服）【复刻】爱露（礼服）、佳代子（礼服）、南、瑠海",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-09-03",
+      "closes_on": "2026-09-10",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260820-7dfecb459a",
+      "game_id": "blue_archive",
+      "name": "名草、尼娅【复刻】紫、莲华、桔梗",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-08-20",
+      "closes_on": "2026-09-03",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260813-36772c3faf",
+      "game_id": "blue_archive",
+      "name": "菲娜（导游）【限定复刻】渚、时【复刻】椿（导游）、海香",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-08-13",
+      "closes_on": "2026-08-20",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260730-4709559222",
+      "game_id": "blue_archive",
+      "name": "【限定】望、光【复刻】纱织、日和、亚津子",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-07-30",
+      "closes_on": "2026-08-13",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ak-20260720-72b47298",
+      "game_id": "arknights",
+      "name": "寻访模拟/永不落幕 复刻 · 酒神",
+      "profile_id": "ak-cn-single-150",
+      "up_names": [
+        "酒神"
+      ],
+      "opens_at": "2026-07-20T16:00:00+08:00",
+      "closes_at": "2026-08-03T03:59:00+08:00",
+      "status": "ready",
+      "source_urls": [
+        "https://prts.wiki/w/卡池一览",
+        "https://prts.wiki/w/寻访规则"
+      ],
+      "source_type": "wiki_archived",
+      "evidence": {
+        "url": "https://prts.wiki/w/卡池一览",
+        "archive": "out/ak-history-browser-20261126.html",
+        "sha256": "5d88d7b3d2625df0bac2966c2528a955f8a8c074687a1ff6cde5411b3bf05947",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260716-52de56c313",
+      "game_id": "blue_archive",
+      "name": "堇（打工）、莱依、泉（新年）【限定复刻】晴奈（新年）、风香（新年）【复刻】明里（新年）",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-07-16",
+      "closes_on": "2026-07-30",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ak-20260710-857facf4",
+      "game_id": "arknights",
+      "name": "寻访模拟/确定性混沌 · 谬因",
+      "profile_id": "ak-cn-single-150",
+      "up_names": [
+        "谬因"
+      ],
+      "opens_at": "2026-07-10T12:00:00+08:00",
+      "closes_at": "2026-07-24T03:59:00+08:00",
+      "status": "ready",
+      "source_urls": [
+        "https://prts.wiki/w/卡池一览",
+        "https://prts.wiki/w/寻访规则"
+      ],
+      "source_type": "wiki_archived",
+      "evidence": {
+        "url": "https://prts.wiki/w/卡池一览",
+        "archive": "out/ak-history-browser-20261126.html",
+        "sha256": "5d88d7b3d2625df0bac2966c2528a955f8a8c074687a1ff6cde5411b3bf05947",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260702-4dc83fe016",
+      "game_id": "blue_archive",
+      "name": "朱莉（打工）、濑名（便服）【限定复刻】花凛（邦妮）、妮露（邦妮）【复刻】茜（邦妮）、明日奈（邦妮）",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-07-02",
+      "closes_on": "2026-07-16",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260618-6215a6c098",
+      "game_id": "blue_archive",
+      "name": "真纪（露营）【复刻】晴（露营）、小玉（露营）、艾米（泳装）",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-06-18",
+      "closes_on": "2026-07-02",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260611-c8a530093a",
+      "game_id": "blue_archive",
+      "name": "【复刻】芹娜（圣诞）、花江（圣诞）",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-06-11",
+      "closes_on": "2026-06-18",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260604-d4b57f93fb",
+      "game_id": "blue_archive",
+      "name": "【FES】莉音、妮露（制服）【FES复刻】花子（泳装）",
+      "up_names": [],
+      "profile_id": null,
+      "opens_on": "2026-06-04",
+      "closes_on": "2026-06-11",
+      "status": "pending",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": "同期开启Fes，三星概率不适用普通3%模板。",
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260528-416d1a8b2f",
+      "game_id": "blue_archive",
+      "name": "（限定）百合园 圣娅【希望如雨 温柔洒落】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-28",
+      "closes_on": "2026-06-04",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260528-33ea6945fb",
+      "game_id": "blue_archive",
+      "name": "（限定）一之濑 明日奈（制服）【自在阳光 照耀天际】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-28",
+      "closes_on": "2026-06-04",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260521-e926193c33",
+      "game_id": "blue_archive",
+      "name": "（复刻）天童 爱丽丝（女仆）【女仆勇者会梦见仙境】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-21",
+      "closes_on": "2026-05-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260521-51d447ebf3",
+      "game_id": "blue_archive",
+      "name": "（复刻）才羽 桃（女仆） 【扫天的共轭复数】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-21",
+      "closes_on": "2026-05-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260521-6cc0a46353",
+      "game_id": "blue_archive",
+      "name": "（复刻）才羽 绿（女仆）【扫海的共轭复数】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-21",
+      "closes_on": "2026-05-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260521-c85b4921b1",
+      "game_id": "blue_archive",
+      "name": "（复刻）飞鸟马 时（邦妮）【迟到兔兔的秘密王牌】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-21",
+      "closes_on": "2026-05-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260521-8df2110cd0",
+      "game_id": "blue_archive",
+      "name": "（复刻）明星 日鞠【清新梦想的可能性】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-21",
+      "closes_on": "2026-05-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260514-225232e0dd",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）早濑 优香（体操服）【理性与热情的Equation】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-14",
+      "closes_on": "2026-05-21",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260514-4bd2d2bdd6",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）伊落 玛丽（体操服） 【憧憬与慈爱的Devotion】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-14",
+      "closes_on": "2026-05-21",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260514-da221accec",
+      "game_id": "blue_archive",
+      "name": "（复刻）黑馆 晴奈（体操服）【未知与探求的Reformation】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-14",
+      "closes_on": "2026-05-21",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260514-accd80a8aa",
+      "game_id": "blue_archive",
+      "name": "（复刻）丰见 琴里（应援团）【向黎明的天空 诉说真心】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-14",
+      "closes_on": "2026-05-21",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260514-b3fd73c308",
+      "game_id": "blue_archive",
+      "name": "（复刻）白石 歌原（应援团）【晴空朗朗 响彻热情】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-14",
+      "closes_on": "2026-05-21",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260514-e868f085cb",
+      "game_id": "blue_archive",
+      "name": "（复刻）生盐 诺亚【雾窗蒙蒙 勾勒刹那】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-05-14",
+      "closes_on": "2026-05-21",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260430-8cfa277c17",
+      "game_id": "blue_archive",
+      "name": "早濑 优香（睡衣）【献给黎明的方程式】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-30",
+      "closes_on": "2026-05-14",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260430-42ddb2ddf1",
+      "game_id": "blue_archive",
+      "name": "生盐 诺亚（睡衣） 【寂静萦绕的回忆录】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-30",
+      "closes_on": "2026-05-14",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260430-f9d7165cc6",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）陆八魔 爱露（新年）【新岁方初始 事业繁盛人增寿 于此聚一同】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-30",
+      "closes_on": "2026-05-14",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260430-79544ac451",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）浅黄 睦月（新年）【二人四手喜相叠 堆乐积木燃祝火】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-30",
+      "closes_on": "2026-05-14",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260430-d3339df18e",
+      "game_id": "blue_archive",
+      "name": "（复刻）鬼方 佳代子（新年）【初春时节至 晨光熹微钟鼓鸣 与君结妙缘】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-30",
+      "closes_on": "2026-05-14",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260430-e3e11637ba",
+      "game_id": "blue_archive",
+      "name": "（复刻）伊草 春香（新年）【捆束庭中千般草 采撷心间一点春】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-30",
+      "closes_on": "2026-05-14",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260416-f175833af3",
+      "game_id": "blue_archive",
+      "name": "元宫 千明【元宫千明决不错过】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-16",
+      "closes_on": "2026-04-30",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260416-f85ba4d674",
+      "game_id": "blue_archive",
+      "name": "京极 皋月 【京极皋月绝不放弃】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-16",
+      "closes_on": "2026-04-30",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260416-88d0f5581a",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）羽沼 真琴【天空为我们而鸣！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-16",
+      "closes_on": "2026-04-30",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260416-d77cbc5837",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）天雨 亚子（礼服）【天之侍者 万籁齐鸣】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-16",
+      "closes_on": "2026-04-30",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260409-9897ae8e02",
+      "game_id": "blue_archive",
+      "name": "（复刻）鬼怒川 霞【温泉开发从爆破开始！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-09",
+      "closes_on": "2026-04-16",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260409-f6a696ed2c",
+      "game_id": "blue_archive",
+      "name": "（复刻）仲正 一花 【如影随形的正义天使！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-09",
+      "closes_on": "2026-04-16",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260409-9fd4196fe9",
+      "game_id": "blue_archive",
+      "name": "（复刻）银镜 伊织【Snipe the target \"L-seven\" !】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-09",
+      "closes_on": "2026-04-16",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260409-d98f96e259",
+      "game_id": "blue_archive",
+      "name": "（复刻）下仓 惠【勇气如温泉般炽热！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-04-09",
+      "closes_on": "2026-04-16",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ak-20260407-4b842427",
+      "game_id": "arknights",
+      "name": "寻访模拟/辟路之人 · 怒潮凛冬",
+      "profile_id": "ak-cn-single-150",
+      "up_names": [
+        "怒潮凛冬"
+      ],
+      "opens_at": "2026-04-07T07:00:00+08:00",
+      "closes_at": "2026-04-21T03:59:00+08:00",
+      "status": "ready",
+      "source_urls": [
+        "https://prts.wiki/w/卡池一览",
+        "https://prts.wiki/w/寻访规则"
+      ],
+      "source_type": "wiki_archived",
+      "evidence": {
+        "url": "https://prts.wiki/w/卡池一览",
+        "archive": "out/ak-history-browser-20261126.html",
+        "sha256": "5d88d7b3d2625df0bac2966c2528a955f8a8c074687a1ff6cde5411b3bf05947",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260326-2fc9fbc639",
+      "game_id": "blue_archive",
+      "name": "（限定）伊落 玛丽（偶像）【拉波尼啊 献予汝光辉之歌】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-03-26",
+      "closes_on": "2026-04-09",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260326-191589fdde",
+      "game_id": "blue_archive",
+      "name": "（限定）歌住 樱子（偶像） 【橄榄树下 祈愿着和平之诗】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-03-26",
+      "closes_on": "2026-04-09",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260312-29045ff99e",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）谷关 忧（泳装）【天高暑远 小筑独乐】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-03-12",
+      "closes_on": "2026-03-26",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260312-4d009ae3d8",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）若叶 日向（泳装） 【波平浪止 息日余热】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-03-12",
+      "closes_on": "2026-03-26",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260312-87143d9f17",
+      "game_id": "blue_archive",
+      "name": "（复刻）枣 伊吕波 【芬芳藏不住 绽放必有时】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-03-12",
+      "closes_on": "2026-03-26",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260305-a6648754ba",
+      "game_id": "blue_archive",
+      "name": "风仓 萌绘（泳装）【紧急上浮，泡影便是引导】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-03-05",
+      "closes_on": "2026-03-12",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260305-8138b53ec4",
+      "game_id": "blue_archive",
+      "name": "（复刻）月雪 宫子（泳装） 【微速前进 向着宁静海岸】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-03-05",
+      "closes_on": "2026-03-12",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260305-8cfa39720f",
+      "game_id": "blue_archive",
+      "name": "（复刻）空井 咲（泳装） 【急速潜航 生路就在水底】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-03-05",
+      "closes_on": "2026-03-12",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260305-1dca015892",
+      "game_id": "blue_archive",
+      "name": "（复刻）霞泽 美游【这里是RABBIT 4，凭指尖完成证明】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-03-05",
+      "closes_on": "2026-03-12",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260228-3d12528dae",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）白洲 梓（泳装）【振翼拥吾至今？】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-28",
+      "closes_on": "2026-03-05",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260228-bb4bbdb668",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）静山 真白（泳装） 【正义永无止境！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-28",
+      "closes_on": "2026-03-05",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260228-fd473ed2b9",
+      "game_id": "blue_archive",
+      "name": "（复刻）阿慈谷 日富美（泳装） 【跑起来！对向日葵的向往】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-28",
+      "closes_on": "2026-03-05",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260228-66bac7bc9a",
+      "game_id": "blue_archive",
+      "name": "（复刻）勘解由小路 紫【有梦的少女啊，要胸怀大志！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-28",
+      "closes_on": "2026-03-05",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260228-01f27ff032",
+      "game_id": "blue_archive",
+      "name": "（复刻）不破 莲华【春日苦短，少女奔跑吧】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-28",
+      "closes_on": "2026-03-05",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260228-a26610534d",
+      "game_id": "blue_archive",
+      "name": "（复刻）桐生 桔梗【铭记于心，少女前进吧】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-28",
+      "closes_on": "2026-03-05",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260214-d4788c4cd7",
+      "game_id": "blue_archive",
+      "name": "龙华 妃咲【黑君有所远虑】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-14",
+      "closes_on": "2026-02-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260214-01b1e0f892",
+      "game_id": "blue_archive",
+      "name": "鹿山 丽情 【行是武的功夫！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-14",
+      "closes_on": "2026-02-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260214-c331eb9c51",
+      "game_id": "blue_archive",
+      "name": "（复刻）春原 瞬（小）（复刻 ★2）中务 桐乃 【守护，终将化作未来】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-14",
+      "closes_on": "2026-02-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260214-16f3ddd77d",
+      "game_id": "blue_archive",
+      "name": "（复刻）药子 纱绫（便服）【全年无休 沉迷研啾！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-14",
+      "closes_on": "2026-02-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260214-332651a366",
+      "game_id": "blue_archive",
+      "name": "（复刻）间宵 时雨（温泉）【蒸腾热气 搅动牛奶】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-14",
+      "closes_on": "2026-02-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260205-4e8ae18ec6",
+      "game_id": "blue_archive",
+      "name": "（限定）锭前 纱织（泳装）【花阴映白浪】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-05",
+      "closes_on": "2026-02-14",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260205-5977f2f558",
+      "game_id": "blue_archive",
+      "name": "（限定）槌永 日和（泳装） 【骤雨让白昼】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-02-05",
+      "closes_on": "2026-02-14",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260129-76176305db",
+      "game_id": "blue_archive",
+      "name": "（限定）小鸟游 星野（武装）【彼处就在约定的正中】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-29",
+      "closes_on": "2026-02-05",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260129-afb12987cb",
+      "game_id": "blue_archive",
+      "name": "（限定）白子*恐怖 【此处即为永远的彼方】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-29",
+      "closes_on": "2026-02-05",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260129-f5d845b683",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）圣园 未花 【你是夜色中的纯真希望】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-29",
+      "closes_on": "2026-02-05",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260122-425f9d437b",
+      "game_id": "blue_archive",
+      "name": "（复刻）姬木 芽瑠（复刻 ★2）秋泉 红叶 【笔胜于枪！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-22",
+      "closes_on": "2026-01-29",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260122-911a606cb9",
+      "game_id": "blue_archive",
+      "name": "（复刻）安守 实梨 【工务之道 始于足下】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-22",
+      "closes_on": "2026-01-29",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260122-aa2863e4b6",
+      "game_id": "blue_archive",
+      "name": "（复刻）连河 切里诺 【今日晴转垮/台，部分地区有骚乱】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-22",
+      "closes_on": "2026-01-29",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260122-4d38f7ce1b",
+      "game_id": "blue_archive",
+      "name": "（复刻）池仓 真里奈 【忠言逆耳，利于突击】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-22",
+      "closes_on": "2026-01-29",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260108-599f5bac68",
+      "game_id": "blue_archive",
+      "name": "尾刃 康娜（泳装） 【指挥室通知监视员，迅速前往滑梯】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-08",
+      "closes_on": "2026-01-22",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260108-543fbd297c",
+      "game_id": "blue_archive",
+      "name": "合欢垣 吹雪（泳装） 【监视员已了解。等我吃完甜甜圈冰淇淋哦】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-08",
+      "closes_on": "2026-01-22",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260101-7a7f633e05",
+      "game_id": "blue_archive",
+      "name": "夜樱 绮罗罗 【难以抵抗My take on！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-01",
+      "closes_on": "2026-01-08",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260101-74f71f0dad",
+      "game_id": "blue_archive",
+      "name": "（复刻）桑上 果穗 【情深山幽处 携手共此生】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-01",
+      "closes_on": "2026-01-08",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260101-221a31fe73",
+      "game_id": "blue_archive",
+      "name": "（复刻）勇美 枫【此身不长久 惜取豆蔻年！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-01",
+      "closes_on": "2026-01-08",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20260101-1cb5831790",
+      "game_id": "blue_archive",
+      "name": "（复刻）大野 月咏【抬头23.4° 可见星光一点】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2026-01-01",
+      "closes_on": "2026-01-08",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251218-f075c2fe21",
+      "game_id": "blue_archive",
+      "name": "池仓 真里奈（旗袍） 【雪上屹立 三日天下】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-18",
+      "closes_on": "2026-01-01",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251218-713d7fe132",
+      "game_id": "blue_archive",
+      "name": "佐城 巴（旗袍） 【雪下绽放 二十一日】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-18",
+      "closes_on": "2026-01-01",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251218-cdbf8204ca",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）久田 泉奈（泳装）【夏日情愫眉间现】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-18",
+      "closes_on": "2026-01-01",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251218-b6cad76d51",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）和乐 千世（泳装）【吟俳诵句问真心】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-18",
+      "closes_on": "2026-01-01",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251218-1a175d3124",
+      "game_id": "blue_archive",
+      "name": "（复刻）水羽 三森（泳装）【纵知此景终将逝 离情亦难却】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-18",
+      "closes_on": "2026-01-01",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251211-be096a403a",
+      "game_id": "blue_archive",
+      "name": "（复刻）朱城 瑠海 【得闲饮茶！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-11",
+      "closes_on": "2025-12-18",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251211-620a69ff83",
+      "game_id": "blue_archive",
+      "name": "（复刻）近卫 南 【龙门黑夜】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-11",
+      "closes_on": "2025-12-18",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251211-cd09355259",
+      "game_id": "blue_archive",
+      "name": "（复刻）春原 瞬【明朝和煦，梅香满园】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-11",
+      "closes_on": "2025-12-18",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251211-28dbb9d7c7",
+      "game_id": "blue_archive",
+      "name": "（复刻）春原 心奈【稚心难捺，梅花盛开！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-11",
+      "closes_on": "2025-12-18",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251204-8717800ad7",
+      "game_id": "blue_archive",
+      "name": "黑见 芹香（泳装） 【夏风徐徐 希望相传】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-04",
+      "closes_on": "2025-12-11",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251204-aa7524176e",
+      "game_id": "blue_archive",
+      "name": "（复刻）砂狼 白子（泳装） 【夏空渺渺 遥寄心愿】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-04",
+      "closes_on": "2025-12-11",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251204-da43de3c5d",
+      "game_id": "blue_archive",
+      "name": "（复刻）十六夜 野宫（泳装）【夏日炎炎 笑靥未改】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-04",
+      "closes_on": "2025-12-11",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251204-386c0b0bfe",
+      "game_id": "blue_archive",
+      "name": "（复刻）狐坂 若藻（泳装）【夏夜绵绵 思念盛开】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-12-04",
+      "closes_on": "2025-12-11",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251120-f869274287",
+      "game_id": "blue_archive",
+      "name": "（绝版限定）御坂 美琴 【纵横驰骋 王牌的电击】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-11-20",
+      "closes_on": "2025-12-04",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251120-79553f384f",
+      "game_id": "blue_archive",
+      "name": "（绝版限定）食蜂 操祈 【缠绕捕获 女王之掌握】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-11-20",
+      "closes_on": "2025-12-04",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251106-d34579fd2e",
+      "game_id": "blue_archive",
+      "name": "才羽 桃（女仆） 【扫天的共轭复数】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-11-06",
+      "closes_on": "2025-11-20",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251106-27a0793a5e",
+      "game_id": "blue_archive",
+      "name": "才羽 绿（女仆） 【扫海的共轭复数】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-11-06",
+      "closes_on": "2025-11-20",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251106-e926193c33",
+      "game_id": "blue_archive",
+      "name": "（复刻）天童 爱丽丝（女仆）【女仆勇者会梦见仙境】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-11-06",
+      "closes_on": "2025-11-20",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251106-c85b4921b1",
+      "game_id": "blue_archive",
+      "name": "（复刻）飞鸟马 时（邦妮）【迟到兔兔的秘密王牌】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-11-06",
+      "closes_on": "2025-11-20",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251023-023a6b6a1a",
+      "game_id": "blue_archive",
+      "name": "春日 椿（导游） 【春花护梦归】",
+      "up_names": [],
+      "profile_id": null,
+      "opens_on": "2025-10-23",
+      "closes_on": "2025-11-06",
+      "status": "pending",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": "同期开启Fes，三星概率不适用普通3%模板。",
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251023-7bb07ece63",
+      "game_id": "blue_archive",
+      "name": "里浜 海香 【潮声唤梦来】",
+      "up_names": [],
+      "profile_id": null,
+      "opens_on": "2025-10-23",
+      "closes_on": "2025-11-06",
+      "status": "pending",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": "同期开启Fes，三星概率不适用普通3%模板。",
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251023-7d148cb1ff",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）桐藤 渚【Where there's tea party there's hope】",
+      "up_names": [],
+      "profile_id": null,
+      "opens_on": "2025-10-23",
+      "closes_on": "2025-11-06",
+      "status": "pending",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": "同期开启Fes，三星概率不适用普通3%模板。",
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251023-a6d1193616",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）飞鸟马 时【Where there's Toki there's victory】",
+      "up_names": [],
+      "profile_id": null,
+      "opens_on": "2025-10-23",
+      "closes_on": "2025-11-06",
+      "status": "pending",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": "同期开启Fes，三星概率不适用普通3%模板。",
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251023-dd54a11c69",
+      "game_id": "blue_archive",
+      "name": "（复刻）水羽 三森【少女之梦，终有绽放之日】",
+      "up_names": [],
+      "profile_id": null,
+      "opens_on": "2025-10-23",
+      "closes_on": "2025-11-06",
+      "status": "pending",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": "同期开启Fes，三星概率不适用普通3%模板。",
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251023-fed8522386",
+      "game_id": "blue_archive",
+      "name": "（复刻）★3 久田 泉奈、★2 河和 静子【庆典乐声响 难掩相思意】",
+      "up_names": [],
+      "profile_id": null,
+      "opens_on": "2025-10-23",
+      "closes_on": "2025-11-06",
+      "status": "pending",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": "同期开启Fes，三星概率不适用普通3%模板。",
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251016-5434f31dc0",
+      "game_id": "blue_archive",
+      "name": "（复刻）杏山 和纱 【黑猫沉入甜蜜梦乡】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-10-16",
+      "closes_on": "2025-10-23",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251016-d79770b231",
+      "game_id": "blue_archive",
+      "name": "（复刻）★3 柚鸟 夏、★2 伊落 玛丽 【彩色玻璃的甜美邀请】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-10-16",
+      "closes_on": "2025-10-23",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251016-e8abf2506c",
+      "game_id": "blue_archive",
+      "name": "（复刻）宇泽 玲纱【挑战更在甜梦之外！】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-10-16",
+      "closes_on": "2025-10-23",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251002-8ca8baadd1",
+      "game_id": "blue_archive",
+      "name": "（限定）杏山 和纱（乐队） 【Who says you can't be sweet】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-10-02",
+      "closes_on": "2025-10-16",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20251002-1c6bf868e5",
+      "game_id": "blue_archive",
+      "name": "（限定）伊原木 好美（乐队） 【Ain't too proud to rely on!】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-10-02",
+      "closes_on": "2025-10-16",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250925-09f750c3e4",
+      "game_id": "blue_archive",
+      "name": "（复刻）歌住 樱子 【无伪信仰 甘甜果实】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-09-25",
+      "closes_on": "2025-10-02",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250925-c4bb89bd1d",
+      "game_id": "blue_archive",
+      "name": "（复刻）古关 忧 【无声话语 仿似残荷】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-09-25",
+      "closes_on": "2025-10-02",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250925-0725af8e50",
+      "game_id": "blue_archive",
+      "name": "（复刻）若叶 日向 【无私相助 一曲赞歌】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-09-25",
+      "closes_on": "2025-10-02",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250911-b40c32bdb1",
+      "game_id": "blue_archive",
+      "name": "鳄渊 明里（新年）【晨起霏微 香几重】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-09-11",
+      "closes_on": "2025-09-25",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250911-8850aa7d9d",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）黑馆 晴奈（新年）【改岁不移志 笑意盈盈春风里 纵情饱口福】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-09-11",
+      "closes_on": "2025-09-25",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250911-4906d7ef1f",
+      "game_id": "blue_archive",
+      "name": "(限定 复刻）爱清 风香（新年）【初诣未迁昔日愿 款待之思恒久远】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-09-11",
+      "closes_on": "2025-09-25",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250911-4c5da6e68f",
+      "game_id": "blue_archive",
+      "name": "（复刻）各务 千寻【从大教堂到市集】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-09-11",
+      "closes_on": "2025-09-25",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250911-c0209d4675",
+      "game_id": "blue_archive",
+      "name": "（复刻）冰室 濑名【独立自主 以骄傲宣誓】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-09-11",
+      "closes_on": "2025-09-25",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250911-cdba916e83",
+      "game_id": "blue_archive",
+      "name": "（复刻）苍森 美祢【着装规范是钢铁白衣】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-09-11",
+      "closes_on": "2025-09-25",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250828-d9b7ce5ce5",
+      "game_id": "blue_archive",
+      "name": "陆八魔 爱露（礼服）【恶/党圆舞曲 狂徒华尔兹】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-08-28",
+      "closes_on": "2025-09-11",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250828-1d10068702",
+      "game_id": "blue_archive",
+      "name": "鬼方 佳代子（礼服）【蓝色重金属】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-08-28",
+      "closes_on": "2025-09-11",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250828-adf58c19bf",
+      "game_id": "blue_archive",
+      "name": "(限定 复刻）角楯 花凛（邦妮）【艳光四射的金玉满堂】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-08-28",
+      "closes_on": "2025-09-11",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250828-271d592ec1",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）美甘 妮露（邦妮）【不由分说的孤注一掷】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-08-28",
+      "closes_on": "2025-09-11",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250828-c78ef088de",
+      "game_id": "blue_archive",
+      "name": "（复刻）一之濑 明日奈（邦妮）【出其不意的帽子戏法】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-08-28",
+      "closes_on": "2025-09-11",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250828-cc4e4c0caa",
+      "game_id": "blue_archive",
+      "name": "（复刻）室笠 茜（邦妮）【过午时分的六六大顺】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-08-28",
+      "closes_on": "2025-09-11",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250821-d3339df18e",
+      "game_id": "blue_archive",
+      "name": "（复刻）鬼方 佳代子（新年）【初春时节至 晨光熹微钟鼓鸣 与君结妙缘】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-08-21",
+      "closes_on": "2025-08-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250821-a821cb3e3a",
+      "game_id": "blue_archive",
+      "name": "（复刻）伊草 春香（新年）【捆束庭中千般草 采撷心中一点春】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-08-21",
+      "closes_on": "2025-08-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250821-95d057e6a6",
+      "game_id": "blue_archive",
+      "name": "(限定 复刻）浅黄 睦月（新年）【二人四手喜相叠 堆乐积木燃祝火】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-08-21",
+      "closes_on": "2025-08-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "ba-cn-20250821-b7adb0698a",
+      "game_id": "blue_archive",
+      "name": "（限定 复刻）陆八魔 爱露（新年）【新春方初始 事业繁盛人增寿 于此聚一同】",
+      "up_names": [],
+      "profile_id": "ba-cn-pickup-3pct",
+      "opens_on": "2025-08-21",
+      "closes_on": "2025-08-28",
+      "status": "ready",
+      "schedule_precision": "date",
+      "source_urls": [
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "source_type": "wiki_dates_user_confirmed_probability",
+      "pending_reason": null,
+      "note": "国服历史招募期。同期列出的角色是可切换的各自独立UP卡池，选择其中一个池时UP为该池角色，其余三星归非UP；并非全部角色同时UP。",
+      "evidence": {
+        "url": "https://www.gamekee.com/ba/599302.html",
+        "archive": "out/ba-history-gamekee-599302.html",
+        "sha256": "a54562e181f873829a0fef87a94de01af23fce0617aa839bfd83c03344b574cb",
+        "captured_date": "2026-11-26"
+      }
+    }
+  ]
+}

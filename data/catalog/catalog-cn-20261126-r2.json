@@ -1,0 +1,1336 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "endfield-cn-catalog-20261126-r2",
+  "created_at": "2026-11-26T12:00:00+08:00",
+  "region": "CN",
+  "notes": "国服官网历史公告回填；名单、时间逐期归档。概率使用用户确认快照，未将预告维护时间当作实际开放时刻。",
+  "rules": [
+    {
+      "schema_version": 1,
+      "snapshot_id": "endfield-cn-user-20261125-r1",
+      "captured_date": "2026-11-25",
+      "timezone": "Asia/Shanghai",
+      "region": "CN",
+      "source_type": "user_confirmed",
+      "source_record": "USR-20261125-r1",
+      "documentation": "docs/phase-1/用户确认规则.md",
+      "historical_backfill_policy": "bind_each_banner_to_its_applicable_snapshot",
+      "common_normal_six_star": {
+        "base_probability": "0.008",
+        "soft_pity_after_failures": 65,
+        "soft_pity_increment": "0.05",
+        "hard_pity_pull": 80,
+        "reset_on_any_six_star": true,
+        "models_five_star": false
+      },
+      "single_up_distribution": {
+        "up_conditional_probability": "0.5",
+        "off_conditional_probability": "0.5",
+        "off_allocation": "equal_per_eligible_character",
+        "same_on_base_soft_and_80_pity": true,
+        "override_at_120": "current_up_probability_one"
+      },
+      "first_up_guarantee": {
+        "pull_threshold": 120,
+        "uses_normal_pulls_only": true,
+        "one_time": true,
+        "early_normal_up_fulfills": true,
+        "expedited_up_fulfills": false,
+        "off_six_star_resets_progress": false,
+        "threshold_action": "replace_this_pull_with_current_up",
+        "resets_six_star_pity": true,
+        "restarts_after_fulfillment": false
+      },
+      "pool_types": {
+        "chartered": {
+          "six_star_pity_scope": "chartered_all",
+          "up_guarantee_scope": "banner_instance",
+          "reward_scope": "banner_instance",
+          "off_roster": "eligible_prior_two_limited_and_standard",
+          "expedited_normal_milestones": [
+            30
+          ],
+          "expedited_pulls_per_milestone": 10,
+          "expedited_carry": "this_instance_only",
+          "intelligence_book_milestone": 60,
+          "book_target": "next_chartered_instance",
+          "book_normal_tickets": 10,
+          "token_period": 240,
+          "token_is_random_pull": false
+        },
+        "reconstruction": {
+          "six_star_pity_scope": "reconstruction_all",
+          "up_guarantee_scope": "character_rerun_family",
+          "reward_scope": "character_rerun_family",
+          "off_roster": "standard_only",
+          "expedited_normal_milestones": [
+            30,
+            60,
+            90
+          ],
+          "expedited_pulls_per_milestone": 10,
+          "expedited_carry": "same_rerun_family",
+          "intelligence_book_milestone": null,
+          "token_period": 240,
+          "token_is_random_pull": false
+        },
+        "standard": {
+          "six_star_pity_scope": "standard_only",
+          "up_guarantee_scope": null,
+          "reward_scope": null,
+          "analysis_scope": "six_star_total",
+          "implements_300_selection": false
+        }
+      },
+      "expedited": {
+        "six_star_probability_per_pull": "0.008",
+        "soft_pity": false,
+        "six_star_hard_pity": false,
+        "independent_six_star_trials": true,
+        "character_distribution": "single_up_distribution",
+        "changes_normal_pity": false,
+        "changes_first_up_guarantee": false,
+        "changes_reward_progress": false
+      },
+      "evaluation": {
+        "primary_metric": "individual_character_weighted_midrank",
+        "formula": "sum(character_count[j] * character_weight[j])",
+        "weight_format": "nonnegative_finite_decimal",
+        "at_least_one_positive_weight": true,
+        "tie_policy": "midrank",
+        "presets": [
+          "up_off_1_1",
+          "up_off_2_1",
+          "up_off_3_1",
+          "up_off_5_1",
+          "up_off_1_0"
+        ],
+        "include_deterministic_rewards_in_random_score": false,
+        "individual_mode_requires_character_counts": true
+      },
+      "catalog_updates": {
+        "wiki_backfill_requested": true,
+        "hot_rule_data_updates_requested": true,
+        "preserve_existing_snapshots": true,
+        "exact_open_time_required_for_single_banner_analysis": false
+      },
+      "deferred": [
+        "beginner_40",
+        "standard_300_selection",
+        "celebration_four_up_rules_pending_catalog"
+      ]
+    }
+  ],
+  "banners": [
+    {
+      "id": "cn-chartered-koke-20261125",
+      "name": "锻砧、行囊与蜜糖 · 小刻",
+      "type": "chartered",
+      "version": "穿越甚大蘑境与你相逢",
+      "up_id": "koke",
+      "characters": [
+        {
+          "id": "koke",
+          "name": "小刻",
+          "kind": "limited"
+        },
+        {
+          "id": "minghe",
+          "name": "明河",
+          "kind": "limited"
+        },
+        {
+          "id": "si",
+          "name": "祀",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "status": "ready",
+      "is_demo": false,
+      "source_type": "official_roster_user_confirmed_probability",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/8535",
+        "https://endfield.hypergryph.com/news/5979"
+      ],
+      "opens_at": null,
+      "closes_at": "2026-12-23T11:59:00+08:00",
+      "opening_note": "2026-11-25版本维护后，实际开服时分待核实",
+      "closing_note": "2026-12-23 11:59（UTC+8）"
+    },
+    {
+      "id": "cn-reconstruction-gilberta-1-20261125",
+      "name": "致每一个飘游之愿 · 洁尔佩塔 · 重构1",
+      "type": "reconstruction",
+      "version": "穿越甚大蘑境与你相逢",
+      "up_id": "gilberta",
+      "characters": [
+        {
+          "id": "gilberta",
+          "name": "洁尔佩塔",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "status": "ready",
+      "is_demo": false,
+      "source_type": "official_roster_user_confirmed_probability",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/7201",
+        "https://endfield.hypergryph.com/news/5979"
+      ],
+      "opens_at": null,
+      "closes_at": "2026-12-16T11:59:00+08:00",
+      "family_id": "gilberta-reruns",
+      "opening_note": "2026-11-25版本维护后，实际开服时分待核实",
+      "closing_note": "2026-12-16 11:59（UTC+8）"
+    },
+    {
+      "id": "cn-reconstruction-rossi-1-20261216",
+      "name": "绯红瑰宝 · 洛茜 · 重构1（预告）",
+      "type": "reconstruction",
+      "version": "穿越甚大蘑境与你相逢",
+      "up_id": "rossi",
+      "characters": [
+        {
+          "id": "rossi",
+          "name": "洛茜",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "status": "ready",
+      "is_demo": false,
+      "source_type": "official_roster_user_confirmed_probability",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/5979"
+      ],
+      "opens_at": "2026-12-16T12:00:00+08:00",
+      "closes_at": null,
+      "family_id": "rossi-reruns",
+      "opening_note": "2026-12-16 12:00（UTC+8），官方预告",
+      "closing_note": "版本更新维护前，日期待确认"
+    },
+    {
+      "id": "cn-reconstruction-yvonne-1-20260924",
+      "name": "绚丽异彩 · 伊冯 · 重构1",
+      "type": "reconstruction",
+      "version": "雪凇幽梦",
+      "up_id": "yvonne",
+      "characters": [
+        {
+          "id": "yvonne",
+          "name": "伊冯",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "status": "ready",
+      "is_demo": false,
+      "source_type": "official_roster_user_confirmed_probability",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/4776"
+      ],
+      "opens_at": null,
+      "closes_at": null,
+      "family_id": "yvonne-reruns",
+      "opening_note": "2026-09-24，公告预告日期；时分待核实",
+      "closing_note": "待核实"
+    },
+    {
+      "id": "cn-standard",
+      "name": "基础寻访 · 六星总数",
+      "type": "standard",
+      "version": "用户确认规则r1",
+      "up_id": null,
+      "characters": [],
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "status": "ready",
+      "is_demo": false,
+      "source_type": "official_roster_user_confirmed_probability",
+      "source_urls": [],
+      "opens_at": null,
+      "closes_at": null,
+      "opening_note": "常驻池",
+      "closing_note": "长期开放"
+    },
+    {
+      "id": "cn-reconstruction-tangtang-1-20261029",
+      "name": "祖泉的新流 · 汤汤 · 重构1",
+      "type": "reconstruction",
+      "status": "ready",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/6094",
+        "https://endfield.hypergryph.com/news/3893"
+      ],
+      "version": "丹青渡",
+      "up_id": "cn-2aee7067a90b",
+      "family_id": "tangtang-reruns",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "opens_at": "2026-10-29T12:00:00+08:00",
+      "closes_at": "2026-11-19T11:59:00+08:00",
+      "characters": [
+        {
+          "id": "cn-2aee7067a90b",
+          "name": "汤汤",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "note": "名单由丹青渡版本公告核实；概率按用户确认基线，80跨重构继承，120和奖励按同名系列继承。"
+    },
+    {
+      "id": "cn-celebration-4up-202605",
+      "name": "2026年5月 · 庆典四UP",
+      "type": "celebration",
+      "status": "pending",
+      "source_urls": [],
+      "pending_reason": "用户提供的历史线索；待Wiki补齐具名卡池、名单和独立四UP机制。"
+    },
+    {
+      "id": "cn-celebration-4up-202612",
+      "name": "2026年12月 · 庆典四UP",
+      "type": "celebration",
+      "status": "pending",
+      "source_urls": [],
+      "pending_reason": "用户提供的未来开放线索；待Wiki与官方确认，禁止套用单UP规则。"
+    },
+    {
+      "id": "chartered-history-7204",
+      "name": "烟火邀星河 · 明河",
+      "type": "chartered",
+      "status": "ready",
+      "version": "公测",
+      "up_id": "minghe",
+      "characters": [
+        {
+          "id": "minghe",
+          "name": "明河",
+          "kind": "limited"
+        },
+        {
+          "id": "si",
+          "name": "祀",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-fe012de201ff",
+          "name": "提弗洛斯",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": "2026-11-05T12:00:00+08:00",
+      "opens_on": "2026-11-05",
+      "closes_at": null,
+      "schedule_text": "2026/11/05 12:00（服务器时间） - 版本更新维护前",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/7204"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/7204",
+          "archive": "out/endfield-article-7204.json",
+          "sha256": "9eafda45ff200bb349627348d846f77fec6ad1d94ce4ed59b7b5c3aa0ab3f458",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：2026/11/05 12:00（服务器时间） - 版本更新维护前"
+    },
+    {
+      "id": "chartered-history-8548",
+      "name": "万物更新 · 祀",
+      "type": "chartered",
+      "status": "ready",
+      "version": "丹青渡",
+      "up_id": "si",
+      "characters": [
+        {
+          "id": "si",
+          "name": "祀",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-fe012de201ff",
+          "name": "提弗洛斯",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-4cb6e4cf5dc6",
+          "name": "梨诺",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": null,
+      "opens_on": "2026-10-15",
+      "closes_at": "2026-11-05T11:59:00+08:00",
+      "schedule_text": "「丹青渡」版本更新后 - 2026/11/05 11:59（服务器时间）",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/8548",
+        "https://endfield.hypergryph.com/news/6094"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/8548",
+          "archive": "out/endfield-article-8548.json",
+          "sha256": "a7164b5e7a8e4e44876594ea0456daf885c6325fdc045bc7f02c5d61bed196b7",
+          "captured_date": "2026-11-26"
+        },
+        {
+          "url": "https://endfield.hypergryph.com/news/6094",
+          "archive": "out/endfield-article-6094.json",
+          "sha256": "ea160fe590f8cfd09c0e3be8df818fb8835ac6ea5f69c86e31d4a699df13f091",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：「丹青渡」版本更新后 - 2026/11/05 11:59（服务器时间）"
+    },
+    {
+      "id": "chartered-history-6097",
+      "name": "冬猎 · 提弗洛斯",
+      "type": "chartered",
+      "status": "ready",
+      "version": "雪凇幽梦",
+      "up_id": "cn-fe012de201ff",
+      "characters": [
+        {
+          "id": "cn-fe012de201ff",
+          "name": "提弗洛斯",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-4cb6e4cf5dc6",
+          "name": "梨诺",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-1187b91dc5b9",
+          "name": "诀",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": null,
+      "opens_on": "2026-09-02",
+      "closes_at": "2026-09-30T11:59:00+08:00",
+      "schedule_text": "「雪凇幽梦」版本开启后 - 2026/09/30 11:59（服务器时间）",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/6097",
+        "https://endfield.hypergryph.com/news/2653"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/6097",
+          "archive": "out/endfield-article-6097.json",
+          "sha256": "c8f313f32d1fcbe16381153c626b75488a0008e68fca8dddf0f0a5617ab71b8f",
+          "captured_date": "2026-11-26"
+        },
+        {
+          "url": "https://endfield.hypergryph.com/news/2653",
+          "archive": "out/endfield-article-2653.json",
+          "sha256": "f66c41a92037434f783acf3cc5a221fe64c80a9ffcca1b780a3e09f60bd1e7ff",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：「雪凇幽梦」版本开启后 - 2026/09/30 11:59（服务器时间）"
+    },
+    {
+      "id": "chartered-history-1165",
+      "name": "晨星于此闪耀 · 梨诺",
+      "type": "chartered",
+      "status": "ready",
+      "version": "公测",
+      "up_id": "cn-4cb6e4cf5dc6",
+      "characters": [
+        {
+          "id": "cn-4cb6e4cf5dc6",
+          "name": "梨诺",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-1187b91dc5b9",
+          "name": "诀",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-9c6a9c45b315",
+          "name": "卡缪",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": "2026-08-09T12:00:00+08:00",
+      "opens_on": "2026-08-09",
+      "closes_at": null,
+      "schedule_text": "2026/08/09 12:00（服务器时间） - 版本更新维护前",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/1165"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/1165",
+          "archive": "out/endfield-article-1165.json",
+          "sha256": "bcd433abe39e36644bb4b105de79cd2e40d41ba722d87fad46a9f66bd12a038c",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：2026/08/09 12:00（服务器时间） - 版本更新维护前"
+    },
+    {
+      "id": "chartered-history-8545",
+      "name": "临渊望北 · 诀",
+      "type": "chartered",
+      "status": "ready",
+      "version": "向渊行",
+      "up_id": "cn-1187b91dc5b9",
+      "characters": [
+        {
+          "id": "cn-1187b91dc5b9",
+          "name": "诀",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-9c6a9c45b315",
+          "name": "卡缪",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-0e586f4f3b8d",
+          "name": "弭弗",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": null,
+      "opens_on": "2026-07-16",
+      "closes_at": "2026-08-09T11:59:00+08:00",
+      "schedule_text": "「向渊行」版本开启后 - 2026/08/09 11:59（服务器时间）",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/8545",
+        "https://endfield.hypergryph.com/news/9335"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/8545",
+          "archive": "out/endfield-article-8545.json",
+          "sha256": "628e4f359efa432b958af072d9f6f2f66eda3fa9a677af633dd08cbd1a91b364",
+          "captured_date": "2026-11-26"
+        },
+        {
+          "url": "https://endfield.hypergryph.com/news/9335",
+          "archive": "out/endfield-article-9335.json",
+          "sha256": "c2ab524076bf4e520d279bd082fd8cefd96687a9a790f660711f88fa428bc65c",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：「向渊行」版本开启后 - 2026/08/09 11:59（服务器时间）"
+    },
+    {
+      "id": "chartered-history-3804",
+      "name": "逐罪者 · 卡缪",
+      "type": "chartered",
+      "status": "ready",
+      "version": "公测",
+      "up_id": "cn-9c6a9c45b315",
+      "characters": [
+        {
+          "id": "cn-9c6a9c45b315",
+          "name": "卡缪",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-0e586f4f3b8d",
+          "name": "弭弗",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-a072bd87b762",
+          "name": "庄方宜",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": "2026-06-26T12:00:00+08:00",
+      "opens_on": "2026-06-26",
+      "closes_at": null,
+      "schedule_text": "2026/06/26 12:00（服务器时间） - 版本更新维护前",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/3804"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/3804",
+          "archive": "out/endfield-article-3804.json",
+          "sha256": "a6845afff38ceb145ac598b15f8e00774ab0f454a09b53ed5c95eb4d7e5f526f",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：2026/06/26 12:00（服务器时间） - 版本更新维护前"
+    },
+    {
+      "id": "chartered-history-2661",
+      "name": "拳出无悔 · 弭弗",
+      "type": "chartered",
+      "status": "ready",
+      "version": "寻遗散记",
+      "up_id": "cn-0e586f4f3b8d",
+      "characters": [
+        {
+          "id": "cn-0e586f4f3b8d",
+          "name": "弭弗",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-a072bd87b762",
+          "name": "庄方宜",
+          "kind": "limited"
+        },
+        {
+          "id": "rossi",
+          "name": "洛茜",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": null,
+      "opens_on": "2026-06-05",
+      "closes_at": "2026-06-26T11:59:00+08:00",
+      "schedule_text": "「寻遗散记」版本开启后 - 2026/06/26 11:59（服务器时间）",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/2661",
+        "https://endfield.hypergryph.com/news/0439"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/2661",
+          "archive": "out/endfield-article-2661.json",
+          "sha256": "1662de0077b893ba1b01c8a8be54fca3877c9f5617ddf55a12f9f2d055bad032",
+          "captured_date": "2026-11-26"
+        },
+        {
+          "url": "https://endfield.hypergryph.com/news/0439",
+          "archive": "out/endfield-article-0439.json",
+          "sha256": "a041b162cebe5d2afa2b67bdbef65afd27675d20bfb0301ff946410da769057a",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：「寻遗散记」版本开启后 - 2026/06/26 11:59（服务器时间）"
+    },
+    {
+      "id": "chartered-history-5999",
+      "name": "春雷动，万物生 · 庄方宜",
+      "type": "chartered",
+      "status": "ready",
+      "version": "春晓时",
+      "up_id": "cn-a072bd87b762",
+      "characters": [
+        {
+          "id": "cn-a072bd87b762",
+          "name": "庄方宜",
+          "kind": "limited"
+        },
+        {
+          "id": "rossi",
+          "name": "洛茜",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-2aee7067a90b",
+          "name": "汤汤",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": null,
+      "opens_on": "2026-04-17",
+      "closes_at": "2026-05-22T11:59:00+08:00",
+      "schedule_text": "「春晓时」版本开启后 - 2026/05/22 11:59（服务器时间）",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/5999",
+        "https://endfield.hypergryph.com/news/9343"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/5999",
+          "archive": "out/endfield-article-5999.json",
+          "sha256": "2418a44f0e92ee94fd42fb206c7b0c8cd621cc9da17bee50a827a3bf88d5a152",
+          "captured_date": "2026-11-26"
+        },
+        {
+          "url": "https://endfield.hypergryph.com/news/9343",
+          "archive": "out/endfield-article-9343.json",
+          "sha256": "53576603e50a56b558affe2f02a54cf89fd655ca47066e5f1cdb1ea4137ea835",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：「春晓时」版本开启后 - 2026/05/22 11:59（服务器时间）"
+    },
+    {
+      "id": "chartered-history-7224",
+      "name": "狼珀 · 洛茜",
+      "type": "chartered",
+      "status": "ready",
+      "version": "公测",
+      "up_id": "rossi",
+      "characters": [
+        {
+          "id": "rossi",
+          "name": "洛茜",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-2aee7067a90b",
+          "name": "汤汤",
+          "kind": "limited"
+        },
+        {
+          "id": "yvonne",
+          "name": "伊冯",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": "2026-03-29T12:00:00+08:00",
+      "opens_on": "2026-03-29",
+      "closes_at": null,
+      "schedule_text": "2026/03/29 12:00（服务器时间） - 版本更新维护前",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/7224"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/7224",
+          "archive": "out/endfield-article-7224.json",
+          "sha256": "9579202567a2e7f8b70e2079b5193106e779aabe2434ef49b9eece789094aabd",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：2026/03/29 12:00（服务器时间） - 版本更新维护前"
+    },
+    {
+      "id": "chartered-history-5992",
+      "name": "河流的女儿 · 汤汤",
+      "type": "chartered",
+      "status": "ready",
+      "version": "新潮起，故渊离",
+      "up_id": "cn-2aee7067a90b",
+      "characters": [
+        {
+          "id": "cn-2aee7067a90b",
+          "name": "汤汤",
+          "kind": "limited"
+        },
+        {
+          "id": "yvonne",
+          "name": "伊冯",
+          "kind": "limited"
+        },
+        {
+          "id": "gilberta",
+          "name": "洁尔佩塔",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": null,
+      "opens_on": "2026-03-12",
+      "closes_at": "2026-03-29T11:59:00+08:00",
+      "schedule_text": "「新潮起，故渊离」版本开启后 - 2026/03/29 11:59（服务器时间）",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/5992",
+        "https://endfield.hypergryph.com/news/6003"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/5992",
+          "archive": "out/endfield-article-5992.json",
+          "sha256": "f4d8a0e71dfbc37f71a4757bbe795be97d8dbaa4ec3af9d78bad755b76e52a58",
+          "captured_date": "2026-11-26"
+        },
+        {
+          "url": "https://endfield.hypergryph.com/news/6003",
+          "archive": "out/endfield-article-6003.json",
+          "sha256": "017b1a8835a8f4cbf674d89b841a40e51815140f19bbca259f4ae6a3da2c9e13",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：「新潮起，故渊离」版本开启后 - 2026/03/29 11:59（服务器时间）"
+    },
+    {
+      "id": "chartered-history-7226",
+      "name": "热烈色彩 · 伊冯",
+      "type": "chartered",
+      "status": "ready",
+      "version": "公测",
+      "up_id": "yvonne",
+      "characters": [
+        {
+          "id": "yvonne",
+          "name": "伊冯",
+          "kind": "limited"
+        },
+        {
+          "id": "gilberta",
+          "name": "洁尔佩塔",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-ca24ddb221cd",
+          "name": "莱万汀",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": "2026-02-24T12:00:00+08:00",
+      "opens_on": "2026-02-24",
+      "closes_at": null,
+      "schedule_text": "2026/02/24 12:00（服务器时间） - 版本更新维护前",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/7226"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/7226",
+          "archive": "out/endfield-article-7226.json",
+          "sha256": "f956f40141085c8e6cba226b9a0f0622b51ca97e7d87e7fe2c8e0d31782305a0",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：2026/02/24 12:00（服务器时间） - 版本更新维护前"
+    },
+    {
+      "id": "chartered-history-8561",
+      "name": "轻飘飘的信使 · 洁尔佩塔",
+      "type": "chartered",
+      "status": "ready",
+      "version": "公测",
+      "up_id": "gilberta",
+      "characters": [
+        {
+          "id": "gilberta",
+          "name": "洁尔佩塔",
+          "kind": "limited"
+        },
+        {
+          "id": "yvonne",
+          "name": "伊冯",
+          "kind": "limited"
+        },
+        {
+          "id": "cn-ca24ddb221cd",
+          "name": "莱万汀",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": "2026-02-07T12:00:00+08:00",
+      "opens_on": "2026-02-07",
+      "closes_at": "2026-02-24T11:59:00+08:00",
+      "schedule_text": "2026/02/07 12:00 - 2026/02/24 11:59（服务器时间）",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/8561"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/8561",
+          "archive": "out/endfield-article-8561.json",
+          "sha256": "cb0f4098bee46eadad1840d3550a798dc804377a28033c3d7454a4b8671b8ed0",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：2026/02/07 12:00 - 2026/02/24 11:59（服务器时间）"
+    },
+    {
+      "id": "chartered-history-1188",
+      "name": "熔火灼痕 · 莱万汀",
+      "type": "chartered",
+      "status": "ready",
+      "version": "公测",
+      "up_id": "cn-ca24ddb221cd",
+      "characters": [
+        {
+          "id": "cn-ca24ddb221cd",
+          "name": "莱万汀",
+          "kind": "limited"
+        },
+        {
+          "id": "gilberta",
+          "name": "洁尔佩塔",
+          "kind": "limited"
+        },
+        {
+          "id": "yvonne",
+          "name": "伊冯",
+          "kind": "limited"
+        },
+        {
+          "id": "ember",
+          "name": "余烬",
+          "kind": "standard"
+        },
+        {
+          "id": "lifeng",
+          "name": "黎风",
+          "kind": "standard"
+        },
+        {
+          "id": "ardelia",
+          "name": "艾尔黛拉",
+          "kind": "standard"
+        },
+        {
+          "id": "last-rite",
+          "name": "别礼",
+          "kind": "standard"
+        },
+        {
+          "id": "pogranichnik",
+          "name": "骏卫",
+          "kind": "standard"
+        }
+      ],
+      "opens_at": null,
+      "opens_on": "2026-01-22",
+      "closes_at": "2026-02-07T11:59:00+08:00",
+      "schedule_text": "公测开启后 - 2026/02/07 11:59（服务器时间）",
+      "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+      "source_urls": [
+        "https://endfield.hypergryph.com/news/1188"
+      ],
+      "evidence": [
+        {
+          "url": "https://endfield.hypergryph.com/news/1188",
+          "archive": "out/endfield-article-1188.json",
+          "sha256": "7f2eca312900c778f39d615e048fa476f56088dac7707ea8ebe7cc9329229816",
+          "captured_date": "2026-11-26"
+        }
+      ],
+      "note": "国服历史池；名单与开放时间来自对应官网公告，概率沿用用户确认基线。官方相对时间原文：公测开启后 - 2026/02/07 11:59（服务器时间）"
+    }
+  ]
+}

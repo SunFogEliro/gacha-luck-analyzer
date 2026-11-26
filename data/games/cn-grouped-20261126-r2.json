@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "cn-grouped-20261126-r2",
+  "captured_at": "2026-11-26T12:00:00+08:00",
+  "profiles": [
+    {
+      "id": "ak-cn-standard-dual-selection",
+      "game_id": "arknights",
+      "game_name": "明日方舟（国服）",
+      "name": "常驻双UP · 150／300次标准选调",
+      "rarity": 6,
+      "base_probability": "0.02",
+      "up_share": "0.5",
+      "soft_after": 50,
+      "increment": "0.02",
+      "hard": 99,
+      "selection": "milestones_dual_150_300",
+      "pity_scope": "standard",
+      "source_type": "wiki_archived",
+      "source_urls": [
+        "https://prts.wiki/w/寻访规则"
+      ],
+      "note": "两名当期UP分别占六星25%，可分别设置权重。累计150次之后的下一个六星为当期UP之一；累计300次之后的下一个六星为另一名UP，各一次。首次选调均分两名UP；第二次选调指定首次选调未出的另一名UP。自然出货不消耗选调。六星垫抽继承其他标准寻访，本期选调次数不继承。请从本期第1抽录起。 出货分类的UP①、UP②顺序以所选卡池提示为准；通用模板可自行约定。",
+      "up_ids": [
+        "up1",
+        "up2"
+      ],
+      "category_shares": {
+        "up1": "0.25",
+        "up2": "0.25",
+        "off": "0.5"
+      },
+      "category_labels": {
+        "up1": "UP①",
+        "up2": "UP②",
+        "off": "非UP"
+      }
+    },
+    {
+      "id": "ak-cn-kernel-dual-selection",
+      "game_id": "arknights",
+      "game_name": "明日方舟（国服）",
+      "name": "中坚双UP · 150／300次中坚选调",
+      "rarity": 6,
+      "base_probability": "0.02",
+      "up_share": "0.5",
+      "soft_after": 50,
+      "increment": "0.02",
+      "hard": 99,
+      "selection": "milestones_dual_150_300",
+      "pity_scope": "kernel",
+      "source_type": "wiki_archived",
+      "source_urls": [
+        "https://prts.wiki/w/寻访规则"
+      ],
+      "note": "六星及UP概率、150／300次选调与常驻双UP相同，但六星垫抽只能从中坚寻访继承，不能填标准寻访垫抽。两名当期UP分别统计，请从本期第1抽录起。 出货分类的UP①、UP②顺序以所选卡池提示为准；通用模板可自行约定。",
+      "up_ids": [
+        "up1",
+        "up2"
+      ],
+      "category_shares": {
+        "up1": "0.25",
+        "up2": "0.25",
+        "off": "0.5"
+      },
+      "category_labels": {
+        "up1": "UP①",
+        "up2": "UP②",
+        "off": "非UP"
+      }
+    },
+    {
+      "id": "ak-cn-limited-dual-70",
+      "game_id": "arknights",
+      "game_name": "明日方舟（国服）",
+      "name": "限定双UP · 两名UP各35%",
+      "rarity": 6,
+      "base_probability": "0.02",
+      "up_share": "0.7",
+      "soft_after": 50,
+      "increment": "0.02",
+      "hard": 99,
+      "selection": "none",
+      "pity_scope": "this_limited_banner",
+      "gift_at": 300,
+      "source_type": "wiki_archived",
+      "source_urls": [
+        "https://prts.wiki/w/寻访规则",
+        "https://prts.wiki/w/卡池一览"
+      ],
+      "note": "适用于两名当期UP各占六星35%、合计70%的常规限定池。往期限定算非UP。六星2%及50次递增规则相同，垫抽只在本期限定内有效。2024年5月起的累计300次额外赠送及契约兑换单独记账，不填入随机出货表；本模板不适用于联动池。请从本期第1抽录起。 出货分类的UP①、UP②顺序以所选卡池提示为准；通用模板可自行约定。",
+      "up_ids": [
+        "up1",
+        "up2"
+      ],
+      "category_shares": {
+        "up1": "0.35",
+        "up2": "0.35",
+        "off": "0.3"
+      },
+      "category_labels": {
+        "up1": "UP①",
+        "up2": "UP②",
+        "off": "非UP"
+      }
+    },
+    {
+      "id": "ak-cn-legacy-dual-50",
+      "game_id": "arknights",
+      "game_name": "明日方舟（国服）",
+      "name": "历史双UP · 无定向选调",
+      "rarity": 6,
+      "base_probability": "0.02",
+      "up_share": "0.5",
+      "soft_after": 50,
+      "increment": "0.02",
+      "hard": 99,
+      "selection": "none",
+      "pity_scope": "standard",
+      "source_type": "wiki_archived",
+      "source_urls": [
+        "https://prts.wiki/w/寻访规则"
+      ],
+      "note": "仅用于该期公告没有150／300选调的历史普通UP池。六星2%、50次后每次增加2个百分点，UP合计占六星50%。录入当前单UP或常驻双UP时，应选择对应的选调模式。 出货分类的UP①、UP②顺序以所选卡池提示为准；通用模板可自行约定。",
+      "up_ids": [
+        "up1",
+        "up2"
+      ],
+      "category_shares": {
+        "up1": "0.25",
+        "up2": "0.25",
+        "off": "0.5"
+      },
+      "category_labels": {
+        "up1": "UP①",
+        "up2": "UP②",
+        "off": "非UP"
+      }
+    }
+  ]
+}

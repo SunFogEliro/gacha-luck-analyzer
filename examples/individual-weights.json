@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+  "banners": [{
+    "id": "demo-abcd", "name": "A/B/C/D个人喜好示例", "type": "chartered", "version": "示例规则r1",
+    "is_demo": true, "up_id": "A",
+    "characters": [
+      {"id": "A", "name": "A（当期UP）", "kind": "limited"},
+      {"id": "B", "name": "B（往期限定）", "kind": "limited"},
+      {"id": "C", "name": "C（常驻）", "kind": "standard"},
+      {"id": "D", "name": "D（常驻）", "kind": "standard"}
+    ]
+  }],
+  "initial": {
+    "pity": {"chartered": 79},
+    "scopes": {"chartered:demo-abcd": {"normal_count": 0, "guarantee_pending": true, "expedited_remaining": 0, "book_pending": false}},
+    "tickets": {}
+  },
+  "plan": [{"banner_id": "demo-abcd", "source": "normal", "count": 2}],
+  "weights": {"A": "5", "B": "3", "C": "0.3", "D": "4"},
+  "observed": {"mode": "counts", "segments": [{"counts": {"A": 1}}]}
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+  "banners": [{
+    "id": "demo-120", "name": "加急UP保留120保障示例", "type": "chartered", "version": "示例规则r1", "is_demo": true,
+    "up_id": "A",
+    "characters": [
+      {"id": "A", "name": "A", "kind": "limited"}, {"id": "B", "name": "B", "kind": "limited"},
+      {"id": "C", "name": "C", "kind": "standard"}, {"id": "D", "name": "D", "kind": "standard"}
+    ]
+  }],
+  "initial": {
+    "pity": {"chartered": 0},
+    "scopes": {"chartered:demo-120": {"normal_count": 0, "guarantee_pending": true, "expedited_remaining": 0, "book_pending": false}},
+    "tickets": {}
+  },
+  "plan": [
+    {"banner_id": "demo-120", "source": "normal", "count": 30},
+    {"banner_id": "demo-120", "source": "expedited", "count": 10},
+    {"banner_id": "demo-120", "source": "normal", "count": 90}
+  ],
+  "weights": {"A": "5", "B": "3", "C": "0.3", "D": "4"},
+  "observed": {
+    "mode": "full",
+    "segments": [
+      {"six_stars": []},
+      {"six_stars": [{"pull": 1, "character_id": "A", "is_up": true, "trigger": "none"}]},
+      {"six_stars": [{"pull": 50, "character_id": "D", "is_up": false, "trigger": "six_star_pity"},
+                      {"pull": 90, "character_id": "A", "is_up": true, "trigger": "first_up_120"}]}
+    ],
+    "final_state": {"pity": {"chartered": 0}, "guarantee_pending": {"chartered:demo-120": false}}
+  }
+}

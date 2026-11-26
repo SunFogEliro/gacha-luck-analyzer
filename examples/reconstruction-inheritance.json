@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+  "banners": [
+    {"id": "A-rerun-1", "name": "A复刻1", "type": "reconstruction", "version": "示例1", "is_demo": true,
+     "family_id": "A-reruns", "up_id": "A", "characters": [{"id": "A", "kind": "limited"}, {"id": "C", "kind": "standard"}]},
+    {"id": "B-rerun-1", "name": "B复刻1", "type": "reconstruction", "version": "示例2", "is_demo": true,
+     "family_id": "B-reruns", "up_id": "B", "characters": [{"id": "B", "kind": "limited"}, {"id": "C", "kind": "standard"}]},
+    {"id": "A-rerun-2", "name": "A复刻2", "type": "reconstruction", "version": "示例3", "is_demo": true,
+     "family_id": "A-reruns", "up_id": "A", "characters": [{"id": "A", "kind": "limited"}, {"id": "C", "kind": "standard"}]}
+  ],
+  "initial": {
+    "pity": {"reconstruction": 7},
+    "scopes": {
+      "reconstruction:A-reruns": {"normal_count": 119, "guarantee_pending": true, "expedited_remaining": 10, "book_pending": false},
+      "reconstruction:B-reruns": {"normal_count": 0, "guarantee_pending": true, "expedited_remaining": 0, "book_pending": false}
+    },
+    "tickets": {}
+  },
+  "plan": [
+    {"banner_id": "A-rerun-1", "source": "expedited", "count": 10},
+    {"banner_id": "B-rerun-1", "source": "normal", "count": 1},
+    {"banner_id": "A-rerun-2", "source": "normal", "count": 1}
+  ],
+  "weights": {"A": "5", "B": "3", "C": "0"},
+  "observed": {
+    "mode": "full", "segments": [
+      {"six_stars": [{"pull": 1, "character_id": "A", "trigger": "none"}]},
+      {"six_stars": []},
+      {"six_stars": [{"pull": 1, "character_id": "A", "trigger": "first_up_120"}]}
+    ],
+    "final_state": {"pity": {"reconstruction": 0}, "guarantee_pending": {"reconstruction:A-reruns": false, "reconstruction:B-reruns": true}}
+  }
+}

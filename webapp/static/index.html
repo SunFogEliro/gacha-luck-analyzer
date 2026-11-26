@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>抽卡运气分析器 · 终末地 / 蔚蓝档案 / 明日方舟</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="shell">
+    <aside>
+      <div class="kicker">ENDFIELD / LUCK</div>
+      <h1>寻访运气分析</h1>
+      <nav>
+        <a href="#home">01　首页</a>
+        <a href="#record">02　抽卡记录</a>
+        <a href="#weights">03　角色权重</a>
+        <a href="#result">04　分析报告</a>
+      </nav>
+      <small>最高稀有度分析 · 国服<br>本地网页 · 0.3</small>
+    </aside>
+
+    <main>
+      <header>
+        <span class="muted"><span id="gameContext">终末地</span> / <b id="context">选择记录</b></span>
+        <span id="health">● 连接中</span>
+      </header>
+
+      <section id="home" class="hero">
+        <div class="kicker">REAL RULES · PERSONAL PREFERENCE</div>
+        <h2>你的角色，你来赋值。</h2>
+        <p id="heroDescription">使用真实六星概率、保底与加急隔离，看看你的结果在同条件玩家中的位置。</p>
+        <button class="primary" id="heroLoad" type="button">载入逐角色示例 →</button>
+      </section>
+
+      <section id="record" class="panel">
+        <div class="heading">
+          <div><div class="kicker">01 · INPUT</div><h3>抽卡记录</h3></div>
+          <div id="exampleControls"><select id="example" aria-label="选择示例"></select><button id="load" type="button">载入示例</button></div>
+        </div>
+
+        <div class="game-select"><label>游戏<select id="game"><option value="endfield">明日方舟：终末地</option><option value="blue_archive">蔚蓝档案（国服）</option><option value="arknights">明日方舟（国服）</option></select></label></div>
+
+        <div class="pool-grid">
+          <label><span id="poolTypeLabel">寻访类型</span>
+            <select id="poolType">
+              <option value="chartered">特许寻访（限定池）</option>
+              <option value="reconstruction">重构寻访（复刻池）</option>
+              <option value="standard">常驻寻访</option>
+              <option value="weapon">武器池（武库申领）</option>
+            </select>
+          </label>
+          <label>卡池<select id="banner" aria-label="选择卡池"></select></label>
+          <label><span id="totalPullsLabel">本次普通抽数</span><input id="totalPulls" type="number" min="0" max="10000" value="0"></label>
+          <label id="pityWrap"><span id="initialPityLabel">进入本次前的六星垫抽</span><input id="initialPity" type="number" min="0" max="79" value="0"></label>
+          <label id="weaponPityWrap" hidden>进入本期前连续未出UP十连数<input id="weaponInitialUp" type="number" min="0" max="7" value="0"></label>
+          <label id="weaponGuaranteeWrap" hidden>同名武器系列的一次性UP保底
+            <select id="weaponGuaranteeUsed">
+              <option value="false">尚未触发</option>
+              <option value="true">已触发</option>
+            </select>
+          </label>
+          <label id="guaranteeWrap">初始120保障
+            <select id="guarantee">
+              <option value="true">尚未获得普通UP</option>
+              <option value="false">已经获得普通UP</option>
+            </select>
+          </label>
+        </div>
+
+        <p class="note" id="inputNote">出货表只填写普通寻访的第几抽；加急招募不占普通抽数、不改变普通保底，因此不填进这张表。选择角色后，填入该角色实际出货的普通抽数。</p>
+        <div class="catalog-actions">
+          <span id="editorStatus" class="editor-status">正在载入可用卡池…</span>
+          <button id="refreshCatalog" type="button">更新卡池与角色选项</button>
+        </div>
+
+        <div class="heading shipments-heading">
+          <h3>出货情况</h3>
+          <button id="addShipment" type="button">＋ 添加一条</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>序号</th><th id="shipmentCategoryLabel">角色名</th><th id="shipmentPullLabel">第几次普通抽</th><th></th></tr></thead>
+            <tbody id="shipments"></tbody>
+          </table>
+        </div>
+
+        <div class="row calc-row">
+          <label>计算方法
+            <select id="method">
+              <option value="exact">精确计算 · 状态动态规划</option>
+              <option value="simulate">固定样本模拟 · NumPy批量</option>
+            </select>
+          </label>
+          <label>随机种子（模拟）<input id="seed" placeholder="留空自动生成"></label>
+          <label>模拟样本数<input id="samples" type="number" value="50000" min="1000" max="1000000"></label>
+        </div>
+
+        <div class="analysis-actions">
+          <span class="muted">记录完成后运行；输入任一更改后重新计算即可更新百分位。</span>
+          <button class="primary" id="run" type="button">运行分析</button>
+        </div>
+
+        <details>
+          <summary>查看／编辑原始 JSON</summary>
+          <textarea id="json" spellcheck="false"></textarea>
+          <div><button id="apply" type="button">应用 JSON</button><button id="downloadInput" type="button">导出输入</button></div>
+        </details>
+      </section>
+
+      <section id="weights" class="panel">
+        <div class="heading">
+          <div><div class="kicker">02 · PREFERENCE</div><h3 id="weightsTitle">角色权重</h3></div>
+          <div id="presets">
+            <button type="button" data-up="1" data-off="1">1:1</button>
+            <button type="button" data-up="3" data-off="1">3:1</button>
+            <button type="button" data-up="5" data-off="1">5:1</button>
+            <button type="button" data-up="1" data-off="0">1:0</button>
+          </div>
+        </div>
+        <p class="muted">权重只改变评价标准，不改变概率；允许非负小数，至少一项大于0。蔚蓝档案与明日方舟按UP／非UP分组。</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>角色</th><th>身份</th><th>实际数量</th><th>独立权重</th></tr></thead>
+          <tbody id="weightRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="result">
+        <div class="panel empty" id="empty">
+          <b>✦</b><h3>运行一次分析，结果会出现在这里</h3>
+          <p class="muted">报告会显示百分位、严格差于／同分／严格好于、理论期望和正态参考图。</p>
+        </div>
+        <div id="results" hidden>
+          <div class="result panel">
+            <div class="kicker">PRIMARY METRIC</div>
+            <strong id="percentile">—</strong>
+            <div>你的综合运气百分位</div>
+            <p id="summary"></p>
+          </div>
+          <div class="cards" id="cards"></div>
+          <div class="panel">
+            <div class="heading"><h3 id="chartTitle">正态参考图</h3><select id="metric" aria-label="选择统计指标"></select></div>
+            <svg id="chart" viewBox="0 0 900 320" role="img" aria-label="正态参考分布与百分位位置"></svg>
+            <p class="muted center" id="chartCaption"></p>
+          </div>
+          <div class="panel">
+            <div class="heading"><h3>可复核报告</h3><button id="downloadReport" type="button">导出 Markdown</button></div>
+            <pre id="report"></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="kicker">RULES / DATA</div><h3>当前网页版本说明</h3>
+        <p id="rulesNote">终末地使用逐角色权重；蔚蓝档案与明日方舟使用UP／非UP分组。每种模式保留独立规则和来源，兑换与额外赠送不计入随机出货。</p>
+        <p class="muted" id="catalog">读取目录中…</p>
+      </section>
+      <div id="error" role="alert" hidden></div>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

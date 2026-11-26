@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "cn-grouped-20261126-r3",
+  "captured_at": "2026-11-26T13:00:00+08:00",
+  "profiles": [
+    {
+      "id": "ba-cn-fes-6pct",
+      "game_id": "blue_archive",
+      "game_name": "蔚蓝档案（国服）",
+      "name": "Fes招募 · 三星6%",
+      "rarity": 3,
+      "base_probability": "0.06",
+      "up_share": "0.1166666666666666666666666667",
+      "up_probability": "0.007",
+      "soft_after": null,
+      "increment": "0",
+      "hard": null,
+      "selection": "none",
+      "pity_scope": "none",
+      "source_type": "wiki_non_cn_reference_with_user_boundary",
+      "source_urls": [
+        "https://bluearchive.fandom.com/wiki/Recruitment",
+        "https://www.gamekee.com/ba/599302.html"
+      ],
+      "note": "Fes按公开规则参考页采用三星6%；当前目录将所选Fes角色按每抽0.7%作为UP，其余三星为非UP，无随机出货保底。公开规则页为日服／国际服资料，国服Fes概率尚需官方国服公告逐期复核；本模板不会把该参考直接表述为国服官方确认。兑换和必得券获得的成员不要填入出货表。"
+    }
+  ]
+}

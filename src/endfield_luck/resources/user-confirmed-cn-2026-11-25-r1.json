@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "endfield-cn-user-20261125-r1",
+  "captured_date": "2026-11-25",
+  "timezone": "Asia/Shanghai",
+  "region": "CN",
+  "source_type": "user_confirmed",
+  "source_record": "USR-20261125-r1",
+  "documentation": "docs/phase-1/用户确认规则.md",
+  "historical_backfill_policy": "bind_each_banner_to_its_applicable_snapshot",
+  "common_normal_six_star": {
+    "base_probability": "0.008",
+    "soft_pity_after_failures": 65,
+    "soft_pity_increment": "0.05",
+    "hard_pity_pull": 80,
+    "reset_on_any_six_star": true,
+    "models_five_star": false
+  },
+  "single_up_distribution": {
+    "up_conditional_probability": "0.5",
+    "off_conditional_probability": "0.5",
+    "off_allocation": "equal_per_eligible_character",
+    "same_on_base_soft_and_80_pity": true,
+    "override_at_120": "current_up_probability_one"
+  },
+  "first_up_guarantee": {
+    "pull_threshold": 120,
+    "uses_normal_pulls_only": true,
+    "one_time": true,
+    "early_normal_up_fulfills": true,
+    "expedited_up_fulfills": false,
+    "off_six_star_resets_progress": false,
+    "threshold_action": "replace_this_pull_with_current_up",
+    "resets_six_star_pity": true,
+    "restarts_after_fulfillment": false
+  },
+  "pool_types": {
+    "chartered": {
+      "six_star_pity_scope": "chartered_all",
+      "up_guarantee_scope": "banner_instance",
+      "reward_scope": "banner_instance",
+      "off_roster": "eligible_prior_two_limited_and_standard",
+      "expedited_normal_milestones": [30],
+      "expedited_pulls_per_milestone": 10,
+      "expedited_carry": "this_instance_only",
+      "intelligence_book_milestone": 60,
+      "book_target": "next_chartered_instance",
+      "book_normal_tickets": 10,
+      "token_period": 240,
+      "token_is_random_pull": false
+    },
+    "reconstruction": {
+      "six_star_pity_scope": "reconstruction_all",
+      "up_guarantee_scope": "character_rerun_family",
+      "reward_scope": "character_rerun_family",
+      "off_roster": "standard_only",
+      "expedited_normal_milestones": [30, 60, 90],
+      "expedited_pulls_per_milestone": 10,
+      "expedited_carry": "same_rerun_family",
+      "intelligence_book_milestone": null,
+      "token_period": 240,
+      "token_is_random_pull": false
+    },
+    "standard": {
+      "six_star_pity_scope": "standard_only",
+      "up_guarantee_scope": null,
+      "reward_scope": null,
+      "analysis_scope": "six_star_total",
+      "implements_300_selection": false
+    }
+  },
+  "expedited": {
+    "six_star_probability_per_pull": "0.008",
+    "soft_pity": false,
+    "six_star_hard_pity": false,
+    "independent_six_star_trials": true,
+    "character_distribution": "single_up_distribution",
+    "changes_normal_pity": false,
+    "changes_first_up_guarantee": false,
+    "changes_reward_progress": false
+  },
+  "evaluation": {
+    "primary_metric": "individual_character_weighted_midrank",
+    "formula": "sum(character_count[j] * character_weight[j])",
+    "weight_format": "nonnegative_finite_decimal",
+    "at_least_one_positive_weight": true,
+    "tie_policy": "midrank",
+    "presets": ["up_off_1_1", "up_off_2_1", "up_off_3_1", "up_off_5_1", "up_off_1_0"],
+    "include_deterministic_rewards_in_random_score": false,
+    "individual_mode_requires_character_counts": true
+  },
+  "catalog_updates": {
+    "wiki_backfill_requested": true,
+    "hot_rule_data_updates_requested": true,
+    "preserve_existing_snapshots": true,
+    "exact_open_time_required_for_single_banner_analysis": false
+  },
+  "deferred": ["beginner_40", "standard_300_selection", "celebration_four_up_rules_pending_catalog"]
+}

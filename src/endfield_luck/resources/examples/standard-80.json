@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "rule_snapshot_id": "endfield-cn-user-20261125-r1",
+  "banners": [{"id": "standard", "name": "基础六星总数示例", "type": "standard", "version": "用户确认r1", "up_id": null, "characters": [], "is_demo": true}],
+  "initial": {"pity": {"standard": 0}, "scopes": {"standard": {"normal_count": 0, "expedited_remaining": 0, "book_pending": false}}, "tickets": {}},
+  "plan": [{"banner_id": "standard", "source": "normal", "count": 80}],
+  "observed": {"mode": "counts", "segments": [{"counts": {"__six_star__": 1}}]}
+}

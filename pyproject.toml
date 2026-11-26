@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "endfield-gacha-luck-analyzer"
+version = "0.3.0"
+description = "State-based Endfield six-star luck analysis with individual character weights"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2.0,<3", "PySide6-Essentials>=6.8,<7", "matplotlib>=3.9,<4"]
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6,<7"]
+
+[project.scripts]
+endfield-luck = "endfield_luck.cli:main"
+endfield-luck-desktop = "endfield_luck.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+endfield_luck = ["resources/*.json", "resources/examples/*.json"]
