@@ -29,6 +29,10 @@
 .\run.cmd analyze examples\individual-weights.json --method simulate --seconds 5 --seed 42
 ```
 
+## 网页部署
+
+仓库包含网页专用的 `Dockerfile` 和 `requirements-web.txt`。部署平台应使用容器启动命令；服务会监听平台提供的 `PORT` 环境变量，并绑定到 `0.0.0.0`。网页端只需要 NumPy，不需要安装桌面版的 Qt、Matplotlib 或 PyInstaller 依赖。
+
 模拟报告记录种子、NumPy版本、完整批计划和有效样本数；在报告页点“重放此模拟”或命令行使用 `--replay 报告.json` 可重现相同批次。时间模式停止时只保留完整批次。
 
 ## 桌面功能
